@@ -1,4 +1,5 @@
 .eggs/
+.venv/
 build/
 dist/
 pysiaf/version.py
